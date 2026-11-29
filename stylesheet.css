@@ -319,6 +319,15 @@ h2 {
   line-height: 1.6;
 }
 
+.paper-authors,
+.paper-authors a {
+  color: #000;
+}
+
+.paper-authors a:hover {
+  text-decoration: underline;
+}
+
 .paper-details .papertitle {
   font-size: 22px;
 }
