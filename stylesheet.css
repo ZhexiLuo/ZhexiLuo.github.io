@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
 :root {
   zoom: 0.75;
   --page-bg: #fbfcf8;
@@ -11,71 +13,6 @@
   --mint: #edf8f2;
   --line: #dceae6;
   --muted: #5e6b6f;
-}
-
-/* latin-ext */
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 400;
-  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAUi-qNiXg7eU0.woff2) format('woff2');
-  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 400;
-  src: local('Lato Italic'), local('Lato-Italic'), url(https://fonts.gstatic.com/s/lato/v15/S6u8w4BMUTPHjxsAXC-qNiXg7Q.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 700;
-  src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_FQftx9897sxZ.woff2) format('woff2');
-  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Lato';
-  font-style: italic;
-  font-weight: 700;
-  src: local('Lato Bold Italic'), local('Lato-BoldItalic'), url(https://fonts.gstatic.com/s/lato/v15/S6u_w4BMUTPHjxsI5wq_Gwftx9897g.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 400;
-  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjxAwXiWtFCfQ7A.woff2) format('woff2');
-  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 400;
-  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v15/S6uyw4BMUTPHjx4wXiWtFCc.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 700;
-  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwaPGQ3q5d0N7w.woff2) format('woff2');
-  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Lato';
-  font-style: normal;
-  font-weight: 700;
-  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v15/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 a {
@@ -104,14 +41,17 @@ th,
 tr,
 p,
 a {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Roboto', Arial, sans-serif;
   font-size: 19px;
+  font-weight: 300;
   line-height: 1.6;
 }
 
+b,
 strong {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 19px;
+  font-weight: 500;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: inherit;
 }
 
 h2 {
@@ -120,21 +60,21 @@ h2 {
   border-bottom: 1px solid var(--line);
   color: var(--heading);
   font-weight: normal;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Roboto', Arial, sans-serif;
   font-size: 29px;
 }
 
 .papertitle {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-family: 'Roboto', Arial, sans-serif;
   font-size: 19px;
   font-weight: 700;
 }
 
 .name {
-  padding-top: 20px;
+  padding-top: 0;
   margin: 0;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 40px;
+  font-family: 'Roboto', Arial, sans-serif;
+  font-size: 38px;
 }
 
 .name-zh {
@@ -146,15 +86,15 @@ h2 {
 }
 
 .intro-text {
-  font-size: 20px;
+  font-size: 19px;
   line-height: 1.65;
 }
 
 .contact-links {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
+  justify-content: flex-start;
+  gap: 8px;
 }
 
 .contact-links a {
@@ -192,40 +132,35 @@ h2 {
 
 .page-layout {
   width: calc(100% - 40px);
-  max-width: 1040px;
+  max-width: 1280px;
   margin: 0 auto;
   border: 0;
   border-spacing: 0;
   table-layout: fixed;
 }
 
-.hero-intro,
-.hero-profile {
-  box-sizing: border-box;
-  padding: 24px;
-}
-
-.hero-intro {
-  width: 63%;
-  vertical-align: middle;
-}
-
-.hero-profile {
-  width: 37%;
-  text-align: center;
-  vertical-align: top;
-}
-
 .hero-panel {
-  table-layout: fixed;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 32px;
+  align-items: start;
+  padding: 32px;
   margin-top: 18px;
-  overflow: hidden;
   border: 1px solid rgb(255 255 255 / 76%);
   border-radius: 18px;
   background: rgb(255 255 255 / 64%);
   box-shadow: 0 10px 32px rgb(38 52 58 / 8%);
   -webkit-backdrop-filter: blur(16px) saturate(112%);
   backdrop-filter: blur(16px) saturate(112%);
+}
+
+.hero-intro,
+.hero-profile {
+  min-width: 0;
+}
+
+.hero-profile {
+  padding-top: 8px;
 }
 
 .profile-carousel {
@@ -302,12 +237,12 @@ h2 {
 }
 
 .paper-preview {
-  width: 46%;
+  width: 38%;
   padding: 16px;
 }
 
 .paper-details {
-  width: 54%;
+  width: 62%;
   padding: 20px;
 }
 
@@ -335,23 +270,21 @@ h2 {
 .paper-keywords {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
   margin: 12px 0 0;
   padding: 0;
   list-style: none;
 }
 
 .paper-keywords li {
-  padding: 4px 12px;
-  border: 1px solid rgb(137 180 171 / 32%);
+  padding: 3px 9px;
+  white-space: nowrap;
+  border: 1px solid #c7ddd5;
   border-radius: 999px;
-  background: linear-gradient(135deg, rgb(255 255 255 / 78%), rgb(222 241 234 / 48%));
-  box-shadow: 0 2px 8px rgb(38 52 58 / 4%), inset 0 1px 0 rgb(255 255 255 / 90%);
-  -webkit-backdrop-filter: blur(12px) saturate(120%);
-  backdrop-filter: blur(12px) saturate(120%);
+  background: #f4faf7;
   color: var(--heading);
-  font-size: 16px;
-  font-weight: 500;
+  font-size: 18px;
+  font-weight: 400;
   line-height: 1.5;
 }
 
@@ -444,6 +377,59 @@ h2 {
   }
 }
 
+.hero-intro .intro-text a,
+.hero-intro .intro-text strong {
+  font-size: inherit;
+}
+
+@media (max-width: 800px) {
+  .hero-panel {
+    grid-template-columns: minmax(0, 1fr) 112px;
+    gap: 16px;
+    padding: 24px;
+    align-items: center;
+  }
+
+  .hero-intro {
+    display: contents;
+  }
+
+  .hero-intro > * {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+
+  .hero-intro > .name {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .hero-profile {
+    grid-column: 2;
+    grid-row: 1;
+    padding: 0;
+  }
+
+  .profile-carousel-button,
+  .profile-photo-counter {
+    font-size: 12px;
+  }
+
+  .profile-carousel-button {
+    padding: 4px;
+  }
+
+  .paper-list > tbody > tr {
+    display: block;
+  }
+
+  .paper-preview,
+  .paper-details {
+    display: block;
+    width: 100%;
+  }
+}
+
 @media (max-width: 570px) {
   :root {
     zoom: 1;
@@ -473,25 +459,11 @@ h2 {
 
   .profile-carousel-button {
     min-height: 44px;
-    min-width: 44px;
+    min-width: 28px;
   }
 
-  .hero-panel > tbody > tr,
-  .paper-list > tbody > tr {
-    display: block;
-  }
-
-  .hero-intro,
-  .hero-profile,
-  .paper-preview,
-  .paper-details {
-    display: block;
-    width: 100%;
-  }
-
-  .hero-intro,
-  .hero-profile {
-    padding: 20px;
+  .hero-panel {
+    padding: 18px;
   }
 
   .profile-carousel {
@@ -506,9 +478,9 @@ h2 {
     flex-wrap: wrap;
   }
 
-  .profile-photo-counter {
-    order: 3;
-    flex-basis: 100%;
+  .paper-keywords li {
+    font-size: 16px;
+    padding: 3px 7px;
   }
 }
 
