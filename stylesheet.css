@@ -577,6 +577,22 @@ span.highlight {
   }
 }
 
+.visitor-map {
+  width: 280px;
+  max-width: 100%;
+  margin: 32px auto 80px;
+  text-align: center;
+}
+
+.visitor-map figcaption {
+  margin-top: 12px;
+}
+
+.visitor-map figcaption a {
+  color: var(--muted);
+  font-size: 16px;
+}
+
 /* Popover styles */
 .wechat-popover {
   display: none; /* Hidden by default */
