@@ -371,6 +371,10 @@ h2 {
   transform: rotateY(180deg);
 }
 
+#tro-grasp-flip.is-flipped {
+  aspect-ratio: 592 / 432;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .paper-flip-inner {
     transition: none;
