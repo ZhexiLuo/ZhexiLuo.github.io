@@ -387,8 +387,10 @@
             </tr>
           </tbody></table>
           <figure id="visitor-map" class="visitor-map">
-            <script async id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=hu6iwxUyaM4dgoh3Q4dAhhs4wuncQ-OD2DxvIftKkOM"></script>
-            <figcaption><a href="https://mapmyvisitors.com/web/1c9f7">Visitor Map (since <time datetime="2026-11-11">Nov 11, 2026</time>)</a></figcaption>
+            <div id="visitor-globe">
+              <script async id="mmvst_globe" src="https://mapmyvisitors.com/globe.js?d=hu6iwxUyaM4dgoh3Q4dAhhs4wuncQ-OD2DxvIftKkOM"></script>
+            </div>
+            <figcaption><a href="https://mapmyvisitors.com/web/1c9f7"><span id="visitor-count">…</span> visits (since <time datetime="2026-11-11">Nov 11, 2026</time>)</a></figcaption>
           </figure>
         </td>
       </tr>
@@ -570,6 +572,20 @@
       }
 
       document.querySelectorAll("[data-github-repo]").forEach(showRepositoryStars);
+    </script>
+
+    <script>
+      const visitorGlobe = document.getElementById("visitor-globe");
+
+      function updateVisitorCount() {
+        const points = [...visitorGlobe.querySelectorAll(".svg_points:first-of-type circle[title]")];
+        const visits = points.reduce((total, point) => total + parseInt(point.getAttribute("title"), 10), 0);
+        document.getElementById("visitor-count").textContent = points.length ? visits.toLocaleString("en-US") : "…";
+      }
+
+      // The rotating globe renders every location twice; count only the first group.
+      new MutationObserver(updateVisitorCount).observe(visitorGlobe, { childList: true, subtree: true });
+      updateVisitorCount();
     </script>
 
   </body>
